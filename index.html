@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charbel Keedy · Portfolio</title>
+<meta name="claude:search" content="Personal engineering portfolio of a third-year Computer and Communications Engineering student. It shows six projects: a live cookie shop website, a gas-station credit ledger, a C++ grades system, a Java receipt scanner, a booking site and a snack brand site, with screenshots, tech stacks and links. White page with serif headlines and red accents, like a developer resume site.">
+<meta name="description" content="Charbel Keedy: Computer and Communications Engineering student building full-stack web apps, Java and C++ software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#555,#a9b6bd);--red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#18262e);--rule:light-dark(#d4dde2,#2a3a43)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+a:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg);z-index:5}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.tab{background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:6px 10px;text-decoration:none}
+header nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+header nav a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:4px}
+header nav a:hover{background:var(--panel)}
+</style>
+<header><div class="wrap">
+  <a class="tab" href="#top">Charbel Keedy</a>
+  <nav><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a href="https://github.com/charbelk66dy-afk">GitHub</a></nav>
+</div></header>
+
+<style>
+.hero{padding:clamp(40px,7vw,88px) 0 clamp(40px,6vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,56px)}
+.hero p{font-size:18px;color:var(--mute);max-width:34em;margin:20px 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.frame{background:var(--panel);border-radius:10px;padding:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.frame .bar{display:flex;gap:6px;align-items:center;padding:2px 4px 10px;font-size:13px;color:var(--mute)}
+.frame .bar i{width:10px;height:10px;border-radius:50%;background:var(--rule)}
+.frame .bar span{margin-left:8px}
+.frame img{border-radius:6px}
+.hero figcaption{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>I build web apps that real businesses use.</h1>
+    <p>I'm Charbel Keedy, a third-year Computer and Communications Engineering student in Lebanon. I work across the stack, from Express and MongoDB back ends to polished front ends, and I write Java and C++ too.</p>
+    <div class="cta"><a class="btn solid" href="#work">See my projects</a><a class="btn" href="https://github.com/charbelk66dy-afk">GitHub profile</a></div>
+  </div>
+  <figure style="margin:0">
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><span>bigecookies.com</span></div>
+      <img src="img/big-e-cookies.jpg" width="1120" height="700" alt="Big E Cookies homepage: headline 'Big cookies. Bigger cravings.' beside a photo of a Nutella cookie in a gold tin"></div>
+    <figcaption>Big E Cookies, a live online shop I designed and built for a Lebanese bakery.</figcaption>
+  </figure>
+</div></section>
+
+<style>
+.work{border-top:1px solid var(--rule);padding:clamp(48px,7vw,88px) 0}
+.work h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
+.lede{color:var(--mute);margin:0 0 40px;max-width:40em}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:40px 0;border-top:1px solid var(--rule)}
+.proj:nth-of-type(even) .pic{order:2}
+.proj h3{font-size:clamp(26px,3vw,34px);margin:6px 0 12px}
+.kind{font-size:14px;font-weight:600;color:var(--red)}
+.proj p{margin:0 0 14px}
+.proj ul{margin:0 0 18px;padding-left:20px}
+.proj li{margin:4px 0}
+.proj .stack{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:0;list-style:none}
+.proj .stack li{background:var(--panel);color:var(--slate);font-size:13px;font-weight:600;padding:4px 10px;border-radius:3px;margin:0}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-weight:600}
+.links a{color:var(--slate);text-underline-offset:4px;padding:8px 0}
+.note{font-size:14px;color:var(--mute);padding:8px 0}
+.pic{background:var(--panel);border-radius:8px;padding:clamp(14px,3vw,28px);display:grid;place-items:center;min-height:260px}
+.pic img{border-radius:4px;box-shadow:0 12px 30px -18px rgba(0,0,0,.4)}
+.paper{background:#fff;max-width:340px}
+.flow{width:100%;display:grid;gap:10px}
+.flow div{display:flex;justify-content:space-between;gap:12px;background:var(--bg);border-left:4px solid var(--slate);padding:12px 14px;border-radius:3px;font-weight:500}
+.flow div span{color:var(--mute);font-weight:400;font-size:14px;text-align:right}
+.flow div.hot{border-color:var(--red)}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even) .pic{order:0}}
+</style>
+<section class="work" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="lede">Six projects: two for real clients, two live on the web, the rest from university courses where I pushed past the brief.</p>
+
+  <article class="proj">
+    <div class="pic"><img src="img/big-e-mobile.jpg" width="900" height="944" alt="Big E Cookies on a phone: the homepage and the flavour cards for Nutella, Cookies and Cream, Pistachio and Lotus" style="max-height:520px;width:auto"></div>
+    <div>
+      <span class="kind">Client project · Live</span>
+      <h3>Big E Cookies</h3>
+      <p>The online shop for a homemade luxury cookie brand. Customers browse flavours, mini cookies, boxes and croissants, build an order in a cart, and send it to the bakery on WhatsApp with one tap.</p>
+      <ul><li>Cart that turns the order into a ready-to-send WhatsApp message</li><li>Fully responsive, on a custom domain through GitHub Pages</li></ul>
+      <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+      <div class="links"><a href="https://bigecookies.com">Visit live site</a><a href="https://github.com/charbelk66dy-afk/bigecookies.github.io">Source code</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="pic"><div class="flow" aria-label="Station Ledger modules">
+      <div class="hot">Customer credit <span>fuel given now, paid later</span></div>
+      <div>Repayments <span>balance per customer</span></div>
+      <div>Stock <span>fuel and products on hand</span></div>
+      <div>Owner dashboard <span>total owed and profit</span></div>
+    </div></div>
+    <div>
+      <span class="kind">Client project · Full stack</span>
+      <h3>Station Ledger</h3>
+      <p>A web app for a gas station owner. When a customer fills up and pays later, the debt goes in the ledger. The owner sees how much each customer owes, how much is out on credit in total, current stock and profit.</p>
+      <ul class="stack"><li>Node.js</li><li>Express</li><li>MongoDB Atlas</li></ul>
+      <div class="links"><span class="note">Private client code. Demo available on request.</span></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="pic"><img class="paper" src="img/grades-report.png" width="557" height="510" alt="Generated PDF report listing a student's five course grades and an overall average of 84.20"></div>
+    <div>
+      <span class="kind">C++ · Programming II</span>
+      <h3>Student Grades Management System</h3>
+      <p>A console app with admin, instructor and student roles. Admins manage courses, instructors record grades, students see their results, and everyone can export PDF reports.</p>
+      <ul><li>Writes PDF files byte by byte with no library, including objects, streams and the cross-reference table</li><li>SHA-256 password hashing implemented from the spec</li><li>Input checks for passwords, emails and phone numbers</li></ul>
+      <ul class="stack"><li>C++17</li><li>STL</li><li>File I/O</li></ul>
+      <div class="links"><a href="https://github.com/charbelk66dy-afk/student-grades-system">Source code</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="pic"><img class="paper" src="img/receipt.png" width="460" height="468" alt="Scanned Cedar Market receipt with milk, bread, zaatar and Panadol, total 899,100 L.L."></div>
+    <div>
+      <span class="kind">Java · Object-Oriented Programming</span>
+      <h3>Receipt Scanner</h3>
+      <p>Point it at a photo of a receipt and it reads the store, items, prices and VAT with OCR, then sorts each item into a spending category, like Groceries, Health or Transport, using editable rules.</p>
+      <ul><li>Tesseract OCR, tested on receipts with misread lines</li><li>Exports expenses to CSV, JSON and XML</li><li>Converts between LBP, USD and EUR with live exchange rates, falling back to a cache when offline</li><li>Bonus REST API in Spring Boot with MongoDB, storing money as exact decimals and tested with Postman</li><li>About 5,700 lines of Java across 64 classes, built on interfaces and design patterns</li></ul>
+      <ul class="stack"><li>Java</li><li>Maven</li><li>Tesseract</li><li>Spring Boot</li><li>MongoDB</li></ul>
+      <div class="links"><a href="https://github.com/charbelk66dy-afk/receipt-scanner">Source code</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="pic"><img src="img/sparkhouse.jpg" width="1120" height="700" alt="SparkHouse homepage: 'Homes, offices and rooftops, cleaned properly.' beside a photo of two cleaners in green uniforms"></div>
+    <div>
+      <span class="kind">Web Programming · Final project · Live</span>
+      <h3>SparkHouse</h3>
+      <p>A full booking website for a cleaning company in Beirut, with three sides to it:</p>
+      <ul><li><b>Visitors</b> browse six services, read customer feedback and contact the company</li><li><b>Customers</b> sign up, book a cleaning and follow its status in My bookings</li><li><b>Admins</b> have a dashboard to confirm, complete or cancel bookings, approve reviews before they go live, read customer messages and manage the services</li></ul>
+      <ul class="stack"><li>Node.js</li><li>Express</li><li>EJS</li><li>MySQL</li><li>Sessions</li><li>Render</li></ul>
+      <div class="links"><a href="https://sparkhouse.onrender.com">Visit live site</a></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="pic"><img src="img/snips.jpg" width="960" height="475" alt="Snips products page with baked potato chip packs: Hot Chili, Barbecue, French Cheese, Honey Mustard"></div>
+    <div>
+      <span class="kind">Web Design · Course project</span>
+      <h3>Snips website</h3>
+      <p>A six-page website for a snack brand, with home, products, videos, about, why us and contact pages. Each page has its own stylesheet, and the products page shows the whole range by line.</p>
+      <ul class="stack"><li>HTML</li><li>CSS</li><li>Bootstrap 5</li></ul>
+      <div class="links"><a href="https://github.com/charbelk66dy-afk/snipsproject">Source code</a></div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.skills{background:var(--panel);padding:clamp(48px,7vw,80px) 0}
+.skills h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 32px}
+.grid div{border-top:2px solid var(--ink);padding:14px 0 24px}
+.grid h3{font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:var(--red);margin-bottom:8px}
+.grid p{margin:0}
+</style>
+<section class="skills" id="skills"><div class="wrap">
+  <h2>What I work with</h2>
+  <div class="grid">
+    <div><h3>Back end</h3><p>Node.js, Express, EJS, REST APIs, Spring Boot, sessions and authentication</p></div>
+    <div><h3>Database design</h3><p>ER modelling, mapping ER diagrams to relational schemas, normalization from 1NF to BCNF</p></div>
+    <div><h3>SQL and PL/SQL</h3><p>SQL queries with grouping and aggregates, Oracle PL/SQL procedures, functions, cursors, exceptions, triggers and compound triggers, records and collections</p></div>
+    <div><h3>Databases</h3><p>MySQL, Oracle, MongoDB and Atlas (NoSQL)</p></div>
+    <div><h3>Front end</h3><p>HTML, CSS, JavaScript, Bootstrap, responsive design</p></div>
+    <div><h3>Languages</h3><p>JavaScript, Java, C++, SQL</p></div>
+    <div><h3>Systems and tools</h3><p>Unix and Linux command line, shell, Git and GitHub, Postman, Maven, Visual Studio, MongoDB Compass</p></div>
+    <div><h3>Engineering</h3><p>Signals and systems, communication systems, electronics</p></div>
+  </div>
+</div></section>
+
+<style>
+footer{padding:clamp(48px,7vw,80px) 0 40px}
+footer h2{font-size:clamp(30px,4vw,44px);max-width:16em}
+footer p{color:var(--mute);margin:16px 0 24px;max-width:36em}
+footer .row{display:flex;gap:12px;flex-wrap:wrap}
+footer small{display:block;margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--mute);font-size:13px}
+</style>
+<footer id="contact"><div class="wrap">
+  <h2>Looking for an internship or a website built?</h2>
+  <p>I'm open to internships and freelance work. Email me at <strong>charbelk66dy@gmail.com</strong>.</p>
+  <div class="row"><a class="btn solid" href="mailto:charbelk66dy@gmail.com">Email me</a><a class="btn" href="https://github.com/charbelk66dy-afk">GitHub</a></div>
+  <small>© 2026 Charbel Keedy</small>
+</div></footer>
+
+</body>
+</html>
